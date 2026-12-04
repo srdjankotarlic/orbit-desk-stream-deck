@@ -16,8 +16,9 @@ The installer requires Stream Deck 7.1 or later, macOS 13 or later or Windows 10
 
 ## Premium
 
+**[Get the Studio bundle for $5 once](https://github.com/sponsors/srdjankotarlic/sponsorships?tier_id=691585)**. Includes all five Premium Stream Deck plug-ins plus ProTimer, PPTBridge SK and Kyron Studio. After payment verification, a read-only GitHub invitation is sent to your personal account.
+
 The full edition contains 120 presets in the same visual style, including 60 animated and 60 static designs.
 
-[Buy Premium for US$4.99 on Gumroad](https://kotagimna.gumroad.com/l/qsdvol).
 
 Use this repository's Issues for feedback. Include your operating system, Stream Deck version, and the action name.
